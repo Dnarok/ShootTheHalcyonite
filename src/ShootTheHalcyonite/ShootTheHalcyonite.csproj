@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>com.github.dnarok.ShootTheHalcyonite</AssemblyName>
+    <AssemblyTitle>ShootTheHalcyonite</AssemblyTitle>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="R2API.Items" Version="*-*" />
+    <PackageReference Include="R2API.Language" Version="*-*" />
+    <PackageReference Include="RoR2BepInExPack" Version="*-*" />
+		<PackageReference Include="RiskOfRain2.GameLibs" Version="*-*" NoWarn="NU5104" />
+  </ItemGroup>
+
+</Project>
